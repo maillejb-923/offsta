@@ -1,0 +1,8 @@
+unzip offstage-athlete-app-vercel.zip
+cd offstage-athlete-app
+git init
+git add .
+git commit -m "chore: init OFFSTAGE athlete portal mvp"
+git branch -M main
+git remote add origin https://github.com/<ton-user>/<ton-repo>.git
+git push -u origin main
